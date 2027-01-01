@@ -1,0 +1,7 @@
+Week 1 of my remote cybersecurity internship at @SkillMe is complete! I built LogSentry, a Python authentication log parser.
+
+I used regular expressions to extract timestamps, usernames, IP addresses and login results. The parser counts successful and failed logins and safely skips malformed lines. I tested it on 50 generated login events and one malformed line.
+
+Here is my demo. Project link: [add your GitHub repository link]
+
+#SkillMe #CybersecurityInternship #CyberSecurity #BuildInPublic #LearningByDoing #Python
