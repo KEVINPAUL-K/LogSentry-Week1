@@ -1,7 +1,0 @@
-Week 2 of my remote cybersecurity internship at @SkillMe is complete! I extended LogSentry with a Python detector for repeated failed logins.
-
-The detector sorts events by time and flags IPs with at least five failures within two minutes. I made the threshold and window configurable and tested both bursts and failures spread over an hour. The sample also demonstrates a possible password-spraying pattern.
-
-Project https://github.com/KEVINPAUL-K/LogSentry-Week1
-
-#SkillMe #CybersecurityInternship #CyberSecurity #Python #BuildInPublic #LearningByDoing
